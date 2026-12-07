@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:03:46.296007+00:00",
+  "generated_at": "2026-12-07T12:03:34.840317+00:00",
   "sources": [
     {
       "venue": "Underground Arts",
@@ -22,50 +22,8 @@
       "link": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-the-underground-dozen-12-ticket-pack-is-back--215760"
     },
     {
-      "date": "2026-12-01",
-      "bands": "toomanystrikers",
-      "venue": "Underground Arts",
-      "link": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-toomanystrikers-211728"
-    },
-    {
-      "date": "2026-12-04",
-      "bands": "Temples ** POSTPONED **",
-      "venue": "Underground Arts",
-      "link": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-temples-postponed--216197"
-    },
-    {
-      "date": "2026-12-04",
-      "bands": "Bonobo / ANISH KUMAR",
-      "venue": "Union Transfer",
-      "link": "https://www.axs.com/events/1474820/bonobo-tickets"
-    },
-    {
-      "date": "2026-12-05",
-      "bands": "Static Dress ** SOLD OUT **",
-      "venue": "Underground Arts",
-      "link": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-static-dress-sold-out--202768"
-    },
-    {
-      "date": "2026-12-05",
-      "bands": "Venna  (21+ Event) / Kaelin Ellis",
-      "venue": "Union Transfer",
-      "link": "https://www.axs.com/events/1558295/venna-21-event-tickets"
-    },
-    {
-      "date": "2026-12-06",
-      "bands": "Kesha + Rihanna Dance Party",
-      "venue": "Underground Arts",
-      "link": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-kesha-rihanna-dance-party-209097"
-    },
-    {
-      "date": "2026-12-07",
-      "bands": "Koffin Kats + Voodoo Glow Skulls",
-      "venue": "Underground Arts",
-      "link": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-koffin-kats-voodoo-glow-skulls-203161"
-    },
-    {
       "date": "2026-12-09",
-      "bands": "Rhye",
+      "bands": "Rhye / DJ Low Iron",
       "venue": "Union Transfer",
       "link": "https://www.axs.com/events/1457701/rhye-tickets"
     },
@@ -233,6 +191,12 @@
     },
     {
       "date": "2027-01-23",
+      "bands": "The TRL Party",
+      "venue": "Underground Arts",
+      "link": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-the-trl-party-216914"
+    },
+    {
+      "date": "2027-01-23",
       "bands": "Puzzle / 3l3d3p",
       "venue": "Union Transfer",
       "link": "https://www.axs.com/events/1664421/puzzle-tickets"
@@ -278,6 +242,12 @@
       "bands": "Babyfxce E",
       "venue": "Union Transfer",
       "link": "https://www.axs.com/events/1668772/babyfxce-e-tickets"
+    },
+    {
+      "date": "2027-02-19",
+      "bands": "Onslaught",
+      "venue": "Underground Arts",
+      "link": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-onslaught-216301"
     },
     {
       "date": "2027-02-20",
@@ -353,6 +323,12 @@
     },
     {
       "date": "2027-03-06",
+      "bands": "Backrooms Rave",
+      "venue": "Underground Arts",
+      "link": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-backrooms-rave-217396"
+    },
+    {
+      "date": "2027-03-06",
       "bands": "Twin Temple / Nuovo Testamento",
       "venue": "Union Transfer",
       "link": "https://www.axs.com/events/1634123/twin-temple-tickets"
@@ -368,6 +344,12 @@
       "bands": "Silversun Pickups / with Hannah Cole",
       "venue": "Union Transfer",
       "link": "https://www.axs.com/events/1679514/silversun-pickups-tickets"
+    },
+    {
+      "date": "2027-03-10",
+      "bands": "Victor Jones",
+      "venue": "Underground Arts",
+      "link": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-victor-jones-216915"
     },
     {
       "date": "2027-03-14",
@@ -484,6 +466,12 @@
       "link": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-john-splithoff-207673"
     },
     {
+      "date": "2027-04-12",
+      "bands": "The Slackers",
+      "venue": "Underground Arts",
+      "link": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-the-slackers-216913"
+    },
+    {
       "date": "2027-04-15",
       "bands": "Tally Hall ** Relocated to Franklin Music Hall **",
       "venue": "Underground Arts",
@@ -554,6 +542,12 @@
       "bands": "Whitney / w/ Tyler Ballgame",
       "venue": "Union Transfer",
       "link": "https://www.axs.com/events/1693115/whitney-tickets"
+    },
+    {
+      "date": "2027-06-18",
+      "bands": "Windhand",
+      "venue": "Underground Arts",
+      "link": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-windhand-216770"
     },
     {
       "date": "2027-09-19",
